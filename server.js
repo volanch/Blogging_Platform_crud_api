@@ -5,7 +5,7 @@ const cors = require('cors');
 
 const connectToDB = require('./blog-api/database/mongodb');
 const blogRoutes = require('./blog-api/routes/blogRoutes');
-const errorHandler = require('./blog-api/middleware/errorHandler');
+const errorHandler = require('./blog-api/middleware/blogErrorHandler');
 const path = require("path");
 
 const app = express();

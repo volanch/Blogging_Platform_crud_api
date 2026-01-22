@@ -1,7 +1,7 @@
 body {
     font-family: "Segoe UI", sans-serif;
-    background-color: #f4f4f9;
-    color: #333;
+    background-color: #ecffe3;
+    color: #000000;
     line-height: 1.6;
     margin: 0;
     padding: 20px;
@@ -14,7 +14,7 @@ body {
 
 h1 {
     text-align: center;
-    color: #2c3e50;
+    color: #000000;
     margin-bottom: 30px;
 }
 
@@ -24,6 +24,10 @@ h1 {
     border-radius: 8px;
     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
     margin-bottom: 40px;
+}
+
+#form-title {
+    text-align: center;
 }
 
 .form-group {
@@ -59,12 +63,12 @@ textarea {
 }
 
 .btn-primary {
-    background-color: #3498db;
+    background-color: #91B7C7;
     color: white;
 }
 
 .btn-primary:hover {
-    background-color: #2980b9;
+    background-color: #abbec6;
 }
 
 .btn-secondary {
@@ -98,10 +102,9 @@ textarea {
 
 .blog-post {
     background: white;
-    border-left: 5px solid #3498db;
+    border: 3px solid #a6e4ff;
     padding: 20px;
     margin-bottom: 20px;
-    border-radius: 4px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.05);
 }
 
@@ -115,7 +118,7 @@ textarea {
 .blog-title {
     margin: 0;
     font-size: 1.4rem;
-    color: #2c3e50;
+    color: #000000;
 }
 
 .blog-meta {
@@ -132,7 +135,6 @@ textarea {
 .actions {
     display: flex;
     justify-content: flex-end;
-    border-top: 2px solid #eee;
     padding-top: 15px;
 }
 
